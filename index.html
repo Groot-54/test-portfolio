@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="profile-pic">
+            <img class="profile-pic" src="profile.png" alt="my-profile pic">
+        </div>
+        <h1>Salmaan Khan</h1>
+        <p style="text-align: center; font-size: 18px;">Welcome to my portfolio!</p>
+        
+        <div class="section">
+            <h2>About Me</h2>
+            <p>Hi! I'm Salmaan and I'm learning frontend development. I like coding and making websites. This is my first portfolio and I'm excited to show you my projects!</p>
+            <button onclick="showMessage()">Hello 👋!</button>
+        </div>
+        
+        <div class="section">
+            <h2>My Skills</h2>
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Problem Solving</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>My Projects</h2>
+            <div class="project">
+                <h3>My First Website</h3>
+                <p>This was my very first HTML page! It had a heading and a paragraph.</p>
+            </div>
+            <div class="project">
+                <h3>Calculator</h3>
+                <p>I made a simple calculator that can add and subtract numbers.</p>
+            </div>
+            <div class="project">
+                <h3>To-Do List</h3>
+                <p>A basic to-do list where you can add tasks (still working on deleting them!).</p>
+            </div>
+        </div>
+        
+        <div class="section contact">
+            <h2>Contact Me</h2>
+            <p>Email: khansi1@rknec.edu</p>
+            <p>Phone: 9211-9211-420</p>
+            
+            <div class="contact-form">
+                <h3>Send me a message!</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" name="name">
+                        <div class="error" id="nameError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Your Email:</label>
+                        <input type="email" id="email" name="email">
+                        <div class="error" id="emailError"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                        <div class="error" id="messageError"></div>
+                    </div>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+            
+            <button onclick="changeColor()">Change Background Color</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
